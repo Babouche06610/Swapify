@@ -17,7 +17,7 @@ A standalone Windows cosmetic customization toolkit and BakkesMod alternative fo
 [![Downloads](https://img.shields.io/github/downloads/Babouche06610/Swapify/total?style=flat-square&color=9569ef&label=Downloads)](https://github.com/Babouche06610/Swapify/releases)
 [![Stars](https://img.shields.io/github/stars/Babouche06610/Swapify?style=flat-square&color=e5b95c)](https://github.com/Babouche06610/Swapify/stargazers)
 
-[✨ Features](#-features) · [📦 Installation](#-installation-guide) · [🎮 First swap](#-your-first-cosmetic-swap) · [🛡️ EAC](#-easy-anti-cheat--game-compatibility) · [❓ FAQ](#-troubleshooting--faq) · [💬 Community](#-community)
+[✨ Features](#-features) · [📦 Installation](#-installation-guide) · [🎮 First swap](#-your-first-cosmetic-swap) · [🛡️ EAC](#️-easy-anti-cheat--game-compatibility) · [❓ FAQ](#-troubleshooting--faq) · [💬 Community](#-community)
 
 </div>
 
@@ -35,7 +35,7 @@ Swapify is a free, independent Rocket League customization application built in 
   <em>Original BOX² Studio startup cinematic · Animated preview</em>
 </div>
 
-> 🎯 **Local customization:** Swapify changes local visual and audio assets. It does not grant inventory ownership, credits, or competitive advantages. See the [game compatibility notes](#-easy-anti-cheat--game-compatibility) before using it.
+> 🎯 **Local customization:** Swapify changes local visual and audio assets. It does not grant inventory ownership, credits, or competitive advantages. See the [game compatibility notes](#️-easy-anti-cheat--game-compatibility) before using it.
 
 ---
 
